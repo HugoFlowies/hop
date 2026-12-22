@@ -90,3 +90,19 @@ See [Contributing](CONTRIBUTING.md) to help, or to add a Linux system.
 
 [MIT](LICENSE). Instrument Sans is under the SIL Open Font License. Linux logos belong to their projects
 and are listed in [SOURCES.md](assets/logos/SOURCES.md). hop isn't affiliated with any of them.
+
+
+## Environment Variables
+
+| Variable | Required | Default | Description |
+|----------|----------|---------|-------------|
+| `hop_PORT` | No | `8080` | HTTP listen port |
+| `hop_DATABASE_URL` | **Yes** | — | JDBC connection string |
+| `hop_DATABASE_HugoFlowiesNAME` | No | `postgres` | DB username |
+| `hop_DATABASE_PASSWORD` | **Yes** | — | DB password |
+| `hop_REDIS_URL` | No | — | Redis URL (enables caching) |
+| `hop_JWT_SECRET` | **Yes** | — | Signing key for JWT |
+| `hop_LOG_LEVEL` | No | `INFO` | `DEBUG`, `INFO`, `WARN`, `ERROR` |
+| `hop_FEATURE_*` | No | varies | Enable/disable individual features |
+
+Tip: Use a `.env` file locally — it's gitignored automatically.
